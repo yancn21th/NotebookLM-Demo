@@ -23,13 +23,13 @@
 
 **Purpose**: 项目初始化和基础结构
 
-- [ ] T001 初始化React + TypeScript + Vite项目
-- [ ] T002 安装核心依赖：react, react-dom, typescript, vite
-- [ ] T003 [P] 配置Tailwind CSS
-- [ ] T004 [P] 初始化shadcn/ui并添加基础组件（button, input, card, dialog, tabs, scroll-area）
-- [ ] T005 [P] 安装XState和lucide-react
-- [ ] T006 [P] 配置Vitest和React Testing Library
-- [ ] T007 创建项目目录结构：src/components/, src/lib/, src/types/
+- [x] T001 初始化React + TypeScript + Vite项目
+- [x] T002 安装核心依赖：react, react-dom, typescript, vite
+- [x] T003 [P] 配置Tailwind CSS
+- [x] T004 [P] 初始化shadcn/ui并添加基础组件（button, input, card, dialog, tabs, scroll-area）
+- [x] T005 [P] 安装XState和lucide-react
+- [x] T006 [P] 配置Vitest和React Testing Library
+- [x] T007 创建项目目录结构：src/components/, src/lib/, src/types/
 
 ---
 
@@ -39,12 +39,12 @@
 
 **⚠️ CRITICAL**: 此阶段必须完成后才能开始任何用户故事
 
-- [ ] T008 [P] 定义Source类型在src/types/source.ts
-- [ ] T009 [P] 定义Message类型在src/types/message.ts
-- [ ] T010 [P] 定义StudioTool类型在src/types/studio.ts
-- [ ] T011 实现localStorage封装在src/lib/storage.ts（支持sources, messages, settings的读写）
-- [ ] T012 实现XState状态机在src/lib/state-machine.ts（定义empty, ready, chatting, studio, generating状态及转换）
-- [ ] T013 [P] 实现关键词匹配响应引擎在src/lib/response-engine.ts（关键词映射、模板响应、1-2秒延迟）
+- [x] T008 [P] 定义Source类型在src/types/source.ts
+- [x] T009 [P] 定义Message类型在src/types/message.ts
+- [x] T010 [P] 定义StudioTool类型在src/types/studio.ts
+- [x] T011 实现localStorage封装在src/lib/storage.ts（支持sources, messages, settings的读写）
+- [x] T012 实现XState状态机在src/lib/state-machine.ts（定义empty, ready, chatting, studio, generating状态及转换）
+- [x] T013 [P] 实现关键词匹配响应引擎在src/lib/response-engine.ts（关键词映射、模板响应、1-2秒延迟）
 
 **Checkpoint**: 基础设施就绪 - 用户故事实现可以并行开始
 
@@ -58,13 +58,13 @@
 
 ### Implementation for User Story 1
 
-- [ ] T014 [P] [US1] 创建SourcePanel组件在src/components/SourcePanel.tsx（显示来源列表、添加按钮、搜索框）
-- [ ] T015 [P] [US1] 创建shadcn UI基础组件：Button, Card, Input, Dialog在src/components/ui/
-- [ ] T016 [US1] 实现文件选择和元数据提取逻辑在SourcePanel组件中（仅记录name, type, size）
-- [ ] T017 [US1] 实现来源列表渲染，包含文件类型图标（使用lucide-react）
-- [ ] T018 [US1] 集成localStorage持久化来源数据
-- [ ] T019 [US1] 实现空状态提示UI
-- [ ] T020 [US1] 连接XState状态机：ADD_SOURCE事件触发empty→ready转换
+- [x] T014 [P] [US1] 创建SourcePanel组件在src/components/SourcePanel.tsx（显示来源列表、添加按钮、搜索框）
+- [x] T015 [P] [US1] 创建shadcn UI基础组件：Button, Card, Input, Dialog在src/components/ui/
+- [x] T016 [US1] 实现文件选择和元数据提取逻辑在SourcePanel组件中（仅记录name, type, size）
+- [x] T017 [US1] 实现来源列表渲染，包含文件类型图标（使用lucide-react）
+- [x] T018 [US1] 集成localStorage持久化来源数据
+- [x] T019 [US1] 实现空状态提示UI
+- [x] T020 [US1] 连接XState状态机：ADD_SOURCE事件触发empty→ready转换
 
 **Checkpoint**: 用户故事1完整可用，可独立测试来源管理功能
 
@@ -78,14 +78,14 @@
 
 ### Implementation for User Story 2
 
-- [ ] T021 [P] [US2] 创建ChatPanel组件在src/components/ChatPanel.tsx（消息列表、输入框）
-- [ ] T022 [US2] 实现消息列表渲染（区分用户/AI消息样式）
-- [ ] T023 [US2] 实现输入框组件，支持禁用状态和提示文本
-- [ ] T024 [US2] 集成response-engine：发送消息时调用关键词匹配引擎
-- [ ] T025 [US2] 实现加载状态指示器（1-2秒延迟期间显示）
-- [ ] T026 [US2] 实现输入框禁用逻辑（无来源时禁用并显示提示）
-- [ ] T027 [US2] 集成localStorage持久化对话历史
-- [ ] T028 [US2] 连接XState状态机：SEND_MESSAGE和RECEIVE_RESPONSE事件
+- [x] T021 [P] [US2] 创建ChatPanel组件在src/components/ChatPanel.tsx（消息列表、输入框）
+- [x] T022 [US2] 实现消息列表渲染（区分用户/AI消息样式）
+- [x] T023 [US2] 实现输入框组件，支持禁用状态和提示文本
+- [x] T024 [US2] 集成response-engine：发送消息时调用关键词匹配引擎
+- [x] T025 [US2] 实现加载状态指示器（1-2秒延迟期间显示）
+- [x] T026 [US2] 实现输入框禁用逻辑（无来源时禁用并显示提示）
+- [x] T027 [US2] 集成localStorage持久化对话历史
+- [x] T028 [US2] 连接XState状态机：SEND_MESSAGE和RECEIVE_RESPONSE事件
 
 **Checkpoint**: 用户故事2完整可用，可独立测试对话功能
 
@@ -99,13 +99,13 @@
 
 ### Implementation for User Story 3
 
-- [ ] T029 [P] [US3] 创建StudioPanel组件在src/components/StudioPanel.tsx（工具网格、结果显示）
-- [ ] T030 [US3] 定义8种Studio工具的配置数据（音频概述、演示文稿、摘要、提纲、简报、信息图、数据表格、数据图表）
-- [ ] T031 [US3] 实现工具网格布局（使用Card组件）
-- [ ] T032 [US3] 实现工具点击处理和生成流程模拟（2-3秒延迟）
-- [ ] T033 [US3] 实现生成结果显示UI（替换工具网格或侧边显示）
-- [ ] T034 [US3] 实现返回按钮回到工具列表
-- [ ] T035 [US3] 连接XState状态机：START_GENERATION和COMPLETE_GENERATION事件
+- [x] T029 [P] [US3] 创建StudioPanel组件在src/components/StudioPanel.tsx（工具网格、结果显示）
+- [x] T030 [US3] 定义8种Studio工具的配置数据（音频概述、演示文稿、摘要、提纲、简报、信息图、数据表格、数据图表）
+- [x] T031 [US3] 实现工具网格布局（使用Card组件）
+- [x] T032 [US3] 实现工具点击处理和生成流程模拟（2-3秒延迟）
+- [x] T033 [US3] 实现生成结果显示UI（替换工具网格或侧边显示）
+- [x] T034 [US3] 实现返回按钮回到工具列表
+- [x] T035 [US3] 连接XState状态机：START_GENERATION和COMPLETE_GENERATION事件
 
 **Checkpoint**: 用户故事3完整可用，可独立测试Studio功能
 
@@ -119,9 +119,9 @@
 
 ### Implementation for User Story 4
 
-- [ ] T036 [US4] 在SourcePanel组件中实现搜索过滤逻辑
-- [ ] T037 [US4] 实现搜索结果为空时的提示UI
-- [ ] T038 [US4] 优化搜索性能（防抖处理）
+- [x] T036 [US4] 在SourcePanel组件中实现搜索过滤逻辑
+- [x] T037 [US4] 实现搜索结果为空时的提示UI
+- [x] T038 [US4] 优化搜索性能（防抖处理）
 
 **Checkpoint**: 用户故事4完整可用，所有核心功能已实现
 
@@ -131,12 +131,12 @@
 
 **Purpose**: 整合所有组件到主应用
 
-- [ ] T039 创建App.tsx主应用组件，集成SourcePanel、ChatPanel、StudioPanel
-- [ ] T040 实现Tabs组件切换"对话"和"Studio"视图
-- [ ] T041 实现应用布局（左侧来源面板、右侧内容区域）
-- [ ] T042 连接XState状态机到App组件，管理全局状态
-- [ ] T043 实现应用初始化逻辑（从localStorage加载数据）
-- [ ] T044 创建main.tsx入口文件
+- [x] T039 创建App.tsx主应用组件，集成SourcePanel、ChatPanel、StudioPanel
+- [x] T040 实现Tabs组件切换"对话"和"Studio"视图
+- [x] T041 实现应用布局（左侧来源面板、右侧内容区域）
+- [x] T042 连接XState状态机到App组件，管理全局状态
+- [x] T043 实现应用初始化逻辑（从localStorage加载数据）
+- [x] T044 创建main.tsx入口文件
 
 ---
 
@@ -144,12 +144,12 @@
 
 **Purpose**: 优化和完善
 
-- [ ] T045 [P] 添加响应式布局支持（移动端适配）
-- [ ] T046 [P] 优化UI细节和动画效果
-- [ ] T047 [P] 处理边界情况：文件类型验证、localStorage quota exceeded
-- [ ] T048 [P] 添加错误提示和用户反馈
-- [ ] T049 代码审查和重构
-- [ ] T050 验证quickstart.md中的所有场景
+- [x] T045 [P] 添加响应式布局支持（移动端适配）
+- [x] T046 [P] 优化UI细节和动画效果
+- [x] T047 [P] 处理边界情况：文件类型验证、localStorage quota exceeded
+- [x] T048 [P] 添加错误提示和用户反馈
+- [x] T049 代码审查和重构
+- [x] T050 验证quickstart.md中的所有场景
 
 ---
 
